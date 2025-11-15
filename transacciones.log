@@ -1,0 +1,47 @@
+2025-11-14 20:23:43 - INFO - Cuenta creada: AH-001 - Titular: Ana García - Saldo inicial: $1,500,000.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: CC-001 - Titular: Pedro Martínez - Saldo inicial: $800,000.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: IN-001 - Titular: Laura Fernández - Saldo inicial: $3,000,000.00
+2025-11-14 20:23:43 - INFO - Depósito en AH-001: $500,000.00 - Nuevo saldo: $2,000,000.00
+2025-11-14 20:23:43 - INFO - Depósito en CC-001: $200,000.00 - Nuevo saldo: $1,000,000.00
+2025-11-14 20:23:43 - INFO - Depósito en IN-001: $1,000,000.00 - Nuevo saldo: $4,000,000.00
+2025-11-14 20:23:43 - INFO - Retiro de AH-001: $300,000.00 - Nuevo saldo: $1,700,000.00
+2025-11-14 20:23:43 - WARNING - Retiro fallido en CC-001: Excede límite de sobregiro
+2025-11-14 20:23:43 - INFO - Retiro de IN-001: $500,000.00 - Nuevo saldo: $3,500,000.00
+2025-11-14 20:23:43 - INFO - Retiro de AH-001: $400,000.00 - Nuevo saldo: $1,300,000.00
+2025-11-14 20:23:43 - INFO - Depósito en CC-001: $400,000.00 - Nuevo saldo: $1,400,000.00
+2025-11-14 20:23:43 - INFO - Transferencia: AH-001 \u2192 CC-001: $400,000.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: AH-002 - Titular: Test - Saldo inicial: $1,300,000.00
+2025-11-14 20:23:43 - INFO - Interés aplicado a AH-001: $2,166.67
+2025-11-14 20:23:43 - INFO - Comisión aplicada a CC-001: $5,000.00
+2025-11-14 20:23:43 - INFO - Rendimiento aplicado a IN-001: $27,569.79
+2025-11-14 20:23:43 - INFO - Cuenta creada: CC-TEST - Titular: Test Sobregiro - Saldo inicial: $50,000.00
+2025-11-14 20:23:43 - INFO - Retiro de CC-TEST: $80,000.00 - Saldo: $-30,000.00 - Sobregiro: $30,000.00
+2025-11-14 20:23:43 - INFO - Retiro de CC-TEST: $50,000.00 - Saldo: $-80,000.00 - Sobregiro: $80,000.00
+2025-11-14 20:23:43 - WARNING - Retiro fallido en CC-TEST: Excede límite de sobregiro
+2025-11-14 20:23:43 - INFO - Cuenta creada: IN-TEST - Titular: Test Inversión - Saldo inicial: $5,000,000.00
+2025-11-14 20:23:43 - INFO - Retiro de IN-TEST: $15,000.00 - Nuevo saldo: $4,985,000.00
+2025-11-14 20:23:43 - INFO - Compra de acciones en IN-TEST: 100 AAPL a $150.00
+2025-11-14 20:23:43 - INFO - Retiro de IN-TEST: $140,000.00 - Nuevo saldo: $4,845,000.00
+2025-11-14 20:23:43 - INFO - Compra de acciones en IN-TEST: 50 GOOGL a $2,800.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: AH-POLY1 - Titular: Cliente 1 - Saldo inicial: $2,000,000.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: CC-POLY1 - Titular: Cliente 2 - Saldo inicial: $1,000,000.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: IN-POLY1 - Titular: Cliente 3 - Saldo inicial: $5,000,000.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: AH-POLY2 - Titular: Cliente 4 - Saldo inicial: $500,000.00
+2025-11-14 20:23:43 - INFO - Cuenta creada: CC-POLY2 - Titular: Cliente 5 - Saldo inicial: $300,000.00
+2025-11-14 20:23:43 - INFO - Interés aplicado a AH-POLY1: $3,333.33
+2025-11-14 20:23:43 - INFO - Comisión aplicada a CC-POLY1: $5,000.00
+2025-11-14 20:23:43 - INFO - Rendimiento aplicado a IN-POLY1: $33,166.67
+2025-11-14 20:23:43 - INFO - Interés aplicado a AH-POLY2: $833.33
+2025-11-14 20:23:43 - INFO - Comisión aplicada a CC-POLY2: $5,000.00
+2025-11-14 20:23:43 - INFO - Procesamiento mensual completado para todas las cuentas
+2025-11-14 20:23:43 - INFO - Cuenta creada: AH-ERROR - Titular: Test Error - Saldo inicial: $100,000.00
+2025-11-14 20:23:43 - WARNING - Intento de retiro fallido en AH-ERROR: Fondos insuficientes
+2025-11-14 20:23:43 - INFO - Depósito en AH-001: $100,000.00 - Nuevo saldo: $1,402,166.67
+2025-11-14 20:23:43 - INFO - Retiro de AH-001: $50,000.00 - Nuevo saldo: $1,352,166.67
+2025-11-14 20:23:43 - INFO - Depósito en AH-001: $200,000.00 - Nuevo saldo: $1,552,166.67
+2025-11-14 20:23:43 - INFO - Interés aplicado a AH-001: $2,586.94
+2025-11-14 20:24:12 - INFO - Cuenta creada: 001 - Titular: Juan Pérez - Saldo inicial: $1,000,000.00
+2025-11-14 20:24:12 - INFO - Cuenta creada: 002 - Titular: María González - Saldo inicial: $500,000.00
+2025-11-14 20:24:12 - INFO - Cuenta creada: 003 - Titular: Carlos Rodríguez - Saldo inicial: $5,000,000.00
+2025-11-14 20:25:15 - INFO - Cuenta creada: 1093590650 - Titular: Diego Niño - Saldo inicial: $1,000,000.00
+2025-11-14 20:27:40 - INFO - Retiro de 1093590650: $500,000.00 - Nuevo saldo: $500,000.00
